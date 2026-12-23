@@ -1,0 +1,16 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512" role="img" aria-label="App das Aulas">
+  <defs><linearGradient id="bg" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#6366f1"/><stop offset="1" stop-color="#0f766e"/></linearGradient></defs>
+  <rect width="512" height="512" rx="96" fill="url(#bg)"/>
+  <circle cx="74" cy="70" r="150" fill="#818cf8" opacity=".45"/>
+  <circle cx="470" cy="455" r="145" fill="#14b8a6" opacity=".35"/>
+  <rect x="248" y="92" width="16" height="54" rx="8" fill="#fff"/>
+  <circle cx="256" cy="82" r="34" fill="#facc15" stroke="#fff" stroke-width="12"/>
+  <rect x="72" y="140" width="368" height="282" rx="48" fill="#fff"/>
+  <path d="M116 190h132v176l-66-34-66 34z" fill="#eef2ff"/>
+  <path d="M264 190h132v176l-66-34-66 34z" fill="#dcfce7"/>
+  <rect x="248" y="190" width="16" height="190" fill="#4f46e5"/>
+  <g stroke-linecap="round" stroke-width="18">
+    <path d="M150 248h72M150 292h72M150 336h72" stroke="#818cf8"/>
+    <path d="M292 248h72M292 292h72M292 336h72" stroke="#0f766e"/>
+  </g>
+</svg>

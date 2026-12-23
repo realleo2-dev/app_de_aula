@@ -1,13 +1,11 @@
-const CACHE_NAME = "app-das-aulas-v1";
+const CACHE_NAME = "app-das-aulas-v2";
 const APP_SHELL = [
   "./",
   "./index.html",
   "./styles.css",
   "./app.js",
   "./manifest.webmanifest",
-  "./icons/icon-192.png",
-  "./icons/icon-512.png",
-  "./icons/apple-touch-icon.png"
+  "./icons/icon.svg"
 ];
 
 self.addEventListener("install", event => {

@@ -1,1 +1,20 @@
-{"background_color":"#f4f6fb","description":"Turmas, alunos, disciplinas, chamada, notas, aulas e calendário, com funcionamento offline após o primeiro acesso.","display":"standalone","icons":[{"purpose":"any maskable","sizes":"192x192","src":"icons/icon-192.png","type":"image/png"},{"purpose":"any maskable","sizes":"512x512","src":"icons/icon-512.png","type":"image/png"}],"lang":"pt-BR","name":"App das Aulas","orientation":"portrait","scope":".","short_name":"Aulas","start_url":".","theme_color":"#4f46e5"}
+{
+  "background_color": "#f4f6fb",
+  "description": "Turmas, alunos, disciplinas, chamada, notas, aulas e calendário, com funcionamento offline após o primeiro acesso.",
+  "display": "standalone",
+  "icons": [
+    {
+      "purpose": "any maskable",
+      "sizes": "any",
+      "src": "icons/icon.svg",
+      "type": "image/svg+xml"
+    }
+  ],
+  "lang": "pt-BR",
+  "name": "App das Aulas",
+  "orientation": "portrait",
+  "scope": ".",
+  "short_name": "Aulas",
+  "start_url": ".",
+  "theme_color": "#4f46e5"
+}
